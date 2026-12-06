@@ -6,7 +6,7 @@
     <description>聚是火簇，散作繁星。</description>
     <language>zh-CN</language>
     <copyright>All rights reserved 2026, Lime</copyright>
-    <lastBuildDate>Sun, 25 Oct 2026 10:57:13 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 07:39:28 GMT</lastBuildDate>
     <generator>Hexo</generator>
     <image>
       <url>https://sudachi.top/icon.png</url>
@@ -14,6 +14,15 @@
       <link>https://sudachi.top/</link>
     </image>
     <atom:link href="https://sudachi.top/rss2.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>dsh-on-xp</title>
+      <link>https://sudachi.top/2026/12/06/dsh-on-xp/</link>
+      <description>
+        <![CDATA[<script type="text&#x2F;javascript" src="https://unpkg.com/kity@2.0.4/dist/kity.min.js"></script><script type="text&#x2F;javascript"]]>
+      </description>
+      <author>Lime</author>
+      <pubDate>Sun, 06 Dec 2026 08:39:28 GMT</pubDate>
+    </item>
     <item>
       <title>DeepSeek Harness指导</title>
       <link>https://sudachi.top/2026/08/14/dsh-guide/</link>

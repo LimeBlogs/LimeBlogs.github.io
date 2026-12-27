@@ -1,33 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <search>
   <entry>
-    <title>【Solitude】Hexo如何引入自定义css?</title>
-    <url>/2025/01/21/customcss/</url>
-    <content><![CDATA[<h2 id="方法">方法</h2>
-<p>!!! warning 警告 该教程仅适用于Solitude主题！
-<br>不过大概思路以及方法都是类似的</p>
-<p>说到自定义css，这是个很美妙的东西，在一定程度上，扩展了主题的实用性以及开发性，因此有许多以solitude的自定义css与js为基础的拓展存在于互联网。</p>
-<div class="admonition info">
-<p class="admonition-title">
-作用
-</p>
-<p>
-自定义字体 <br>拓展主题功能 <br>美化 <br>…
-</p>
-</div>
-<p>那么话不多说，其实很简单，新建个目录，一行代码即可
-<br>首先在<code>hexo-theme-solitude/source/css/</code><br>其实就是你的Solitude主题的<code>source</code>目录下的<code>css</code>目录下创建一个<code>custom</code>文件夹，名称也是随意的<br>接着，使用文本编辑器打开<code>css</code>目录下的<code>index.styl</code><br>在顶部添加这样一行代码。</p>
-<figure class="highlight styl"><table><tr><td class="code"><pre><span class="line"><span class="keyword">@import</span> <span class="string">&#x27;custom/*.css&#x27;</span></span><br></pre></td></tr></table></figure>
-<p>这样，在custom目录下的所有css都会起作用。 即操作完毕。</p>
+    <title>dsh-on-xp</title>
+    <url>/2026/12/06/dsh-on-xp/</url>
+    <content><![CDATA[
 <script type="text&#x2F;javascript" src="https://unpkg.com/kity@2.0.4/dist/kity.min.js"></script><script type="text&#x2F;javascript" src="https://unpkg.com/kityminder-core@1.4.50/dist/kityminder.core.min.js"></script><script defer="true" type="text&#x2F;javascript" src="https://unpkg.com/hexo-simple-mindmap@0.8.0/dist/mindmap.min.js"></script><link rel="stylesheet" type="text&#x2F;css" href="https://unpkg.com/hexo-simple-mindmap@0.8.0/dist/mindmap.min.css">]]></content>
-      <categories>
-        <category>教程</category>
-      </categories>
-      <tags>
-        <tag>博客</tag>
-        <tag>建站</tag>
-        <tag>Hexo</tag>
-      </tags>
   </entry>
   <entry>
     <title>DeepSeek Harness指导</title>
@@ -186,257 +163,40 @@ href="https://tech.yemengstar.com/hexo-tutorial-deploy-githubpages-beginner/">�
         <category>教程</category>
       </categories>
       <tags>
-        <tag>博客</tag>
         <tag>建站</tag>
+        <tag>博客</tag>
         <tag>Hexo</tag>
         <tag>入门</tag>
         <tag>Github</tag>
       </tags>
   </entry>
   <entry>
-    <title>安卓如何使用Tyranor游玩Galgame</title>
-    <url>/2026/02/06/galgameandroid/</url>
-    <content><![CDATA[<h2 id="配套视频教程">配套视频教程</h2>
-<p>我在<a
-href="https://www.bilibili.com/video/BV1xQFkzmEGE/">Bilibili</a>发布了视频教程，欢迎支持我</p>
-<iframe src="//player.bilibili.com/player.html?isOutside=true&amp;aid=116023944548325&amp;bvid=BV1xQFkzmEGE&amp;cid=35868510916&amp;p=1&amp;autoplay=0" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true" width="100%" height="500" scrolling="no" frameborder="0" sandbox="allow-top-navigation allow-same-origin allow-forms allow-scripts">
-</iframe>
-<h2 id="安装tyranor">安装Tyranor</h2>
-<blockquote>
-<p>Tyranor是安卓上的Galgame模拟器，现已支持基于Ons/Krkr2引擎的游戏。基本大众些的Galgame基本都可以运行。</p>
-</blockquote>
-<p><img src="/LimePan/androidGalgame/Tyranor_icon.webp"
-alt="TyranorLogo - 这几把有点糊(我压缩的问题)" /><br></p>
-<p><img src="/LimePan/androidGalgame/tg_ty.webp"
-alt="Telegram Update Log" /><br></p>
-<p>这里给一下官方的Telegram频道，有兴趣的同学可以加入并支持开发者。</p>
-<p><a target="_blank" href="https://t.me/Tyranor" style="position: relative; display: -webkit-box; display: -webkit-flex; display: -ms-flexbox; display: flex; box-sizing: border-box; -webkit-flex-direction: row; -ms-flex-direction: row; flex-direction: row; -webkit-align-items: center; -webkit-box-align: center; -ms-flex-align: center; align-items: center; width: 390px; min-height: 84px; border-radius: 8px; max-width: 100%; overflow: hidden; margin: 16px auto; padding: 12px 12px 9px 12px; background-color: #F6F6F6;"><span
-class="LinkCard-contents"><span
-style="display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; text-overflow: ellipsis; max-height: 40px; line-height: 1.25; color: #121212;">Telegram/tyranor</span><span
-style="display: -webkit-box; font-size: 13px; height: 18px; line-height: 18px; color: #999; word-break: break-all; text-overflow: ellipsis; overflow: hidden; -webkit-line-clamp: 1; -webkit-box-orient: vertical;"><span
-style="display: inline-flex; align-items: center;"><svg class="Zi Zi--InsertLink" fill="currentColor" viewBox="0 0 24 24" width="14" height="14"><path d="M13.414 4.222a4.5 4.5 0 1 1 6.364 6.364l-3.005 3.005a.5.5 0 0 1-.707 0l-.707-.707a.5.5 0 0 1 0-.707l3.005-3.005a2.5 2.5 0 1 0-3.536-3.536l-3.005 3.005a.5.5 0 0 1-.707 0l-.707-.707a.5.5 0 0 1 0-.707l3.005-3.005zm-6.187 6.187a.5.5 0 0 1 .638-.058l.07.058.706.707a.5.5 0 0 1 .058.638l-.058.07-3.005 3.004a2.5 2.5 0 0 0 3.405 3.658l.13-.122 3.006-3.005a.5.5 0 0 1 .638-.058l.069.058.707.707a.5.5 0 0 1 .058.638l-.058.069-3.005 3.005a4.5 4.5 0 0 1-6.524-6.196l.16-.168 3.005-3.005zm8.132-3.182a.25.25 0 0 1 .353 0l1.061 1.06a.25.25 0 0 1 0 .354l-8.132 8.132a.25.25 0 0 1-.353 0l-1.061-1.06a.25.25 0 0 1 0-.354l8.132-8.132z"></path></svg></span><span>https://t.me/Tyranor</span></span></span></a></p>
-<p>当然，如果你无合适的网络环境，我也提供了蓝奏云链接供你下载。</p>
-<p><a target="_blank" href="https://lime.lanzout.com/ieuyZ3hysbgf" style="position: relative; display: -webkit-box; display: -webkit-flex; display: -ms-flexbox; display: flex; box-sizing: border-box; -webkit-flex-direction: row; -ms-flex-direction: row; flex-direction: row; -webkit-align-items: center; -webkit-box-align: center; -ms-flex-align: center; align-items: center; width: 390px; min-height: 84px; border-radius: 8px; max-width: 100%; overflow: hidden; margin: 16px auto; padding: 12px 12px 9px 12px; background-color: #F6F6F6;"><span
-class="LinkCard-contents"><span
-style="display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; text-overflow: ellipsis; max-height: 40px; line-height: 1.25; color: #121212;">蓝奏云/Tyranor2.3.4</span><span
-style="display: -webkit-box; font-size: 13px; height: 18px; line-height: 18px; color: #999; word-break: break-all; text-overflow: ellipsis; overflow: hidden; -webkit-line-clamp: 1; -webkit-box-orient: vertical;"><span
-style="display: inline-flex; align-items: center;"><svg class="Zi Zi--InsertLink" fill="currentColor" viewBox="0 0 24 24" width="14" height="14"><path d="M13.414 4.222a4.5 4.5 0 1 1 6.364 6.364l-3.005 3.005a.5.5 0 0 1-.707 0l-.707-.707a.5.5 0 0 1 0-.707l3.005-3.005a2.5 2.5 0 1 0-3.536-3.536l-3.005 3.005a.5.5 0 0 1-.707 0l-.707-.707a.5.5 0 0 1 0-.707l3.005-3.005zm-6.187 6.187a.5.5 0 0 1 .638-.058l.07.058.706.707a.5.5 0 0 1 .058.638l-.058.07-3.005 3.004a2.5 2.5 0 0 0 3.405 3.658l.13-.122 3.006-3.005a.5.5 0 0 1 .638-.058l.069.058.707.707a.5.5 0 0 1 .058.638l-.058.069-3.005 3.005a4.5 4.5 0 0 1-6.524-6.196l.16-.168 3.005-3.005zm8.132-3.182a.25.25 0 0 1 .353 0l1.061 1.06a.25.25 0 0 1 0 .354l-8.132 8.132a.25.25 0 0 1-.353 0l-1.061-1.06a.25.25 0 0 1 0-.354l8.132-8.132z"></path></svg></span><span>https://lime.lanzout.com/ieuyZ3hysbgf</span></span></span></a></p>
-<p>安装之后使用<code>MT管理器</code>打开压缩包，然后选择安装包安装即可。</p>
-<p><img src="/LimePan/androidGalgame/install_ty.webp"
-alt="h2 install" /><br></p>
-<h2 id="获取更多资源">获取更多资源</h2>
-<p>Galgame资源你可以从很多地方获取，接下来我会提供些你可能用的到的网站去获取<code>Krkr2/Ons</code>移植过的Galgame资源。<br></p>
-<div class="admonition todo">
+    <title>【Solitude】Hexo如何引入自定义css?</title>
+    <url>/2025/01/21/customcss/</url>
+    <content><![CDATA[<h2 id="方法">方法</h2>
+<p>!!! warning 警告 该教程仅适用于Solitude主题！
+<br>不过大概思路以及方法都是类似的</p>
+<p>说到自定义css，这是个很美妙的东西，在一定程度上，扩展了主题的实用性以及开发性，因此有许多以solitude的自定义css与js为基础的拓展存在于互联网。</p>
+<div class="admonition info">
 <p class="admonition-title">
-提示
+作用
 </p>
 <p>
-视频中有许多内容我没有提到，一个是因为平台敏感缘故，还有原因是Galgame无需太过出圈，只留给真正感兴趣的同学。
+自定义字体 <br>拓展主题功能 <br>美化 <br>…
 </p>
 </div>
-<h3 id="galsites">GalSites</h3>
-<blockquote>
-<p>免费GalGame资源站目录，收录了诸多免费的gal资源站，是一个收藏夹类的项目。</p>
-</blockquote>
-<div class="admonition fail">
-<p class="admonition-title">
-提示
-</p>
-<p>
-由于奇怪的原因，你可能无法正常访问Github，开始前请先准备好合适的网络环境。
-</p>
-</div>
-<p><img src="/LimePan/androidGalgame/galsites.webp"
-alt="站点截图" /><br></p>
-<p><a target="_blank" href="https://github.com/Shrans/GalSites" style="position: relative; display: -webkit-box; display: -webkit-flex; display: -ms-flexbox; display: flex; box-sizing: border-box; -webkit-flex-direction: row; -ms-flex-direction: row; flex-direction: row; -webkit-align-items: center; -webkit-box-align: center; -ms-flex-align: center; align-items: center; width: 390px; min-height: 84px; border-radius: 8px; max-width: 100%; overflow: hidden; margin: 16px auto; padding: 12px 12px 9px 12px; background-color: #F6F6F6;"><span
-class="LinkCard-contents"><span
-style="display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; text-overflow: ellipsis; max-height: 40px; line-height: 1.25; color: #121212;">Github/Galsites</span><span
-style="display: -webkit-box; font-size: 13px; height: 18px; line-height: 18px; color: #999; word-break: break-all; text-overflow: ellipsis; overflow: hidden; -webkit-line-clamp: 1; -webkit-box-orient: vertical;"><span
-style="display: inline-flex; align-items: center;"><svg class="Zi Zi--InsertLink" fill="currentColor" viewBox="0 0 24 24" width="14" height="14"><path d="M13.414 4.222a4.5 4.5 0 1 1 6.364 6.364l-3.005 3.005a.5.5 0 0 1-.707 0l-.707-.707a.5.5 0 0 1 0-.707l3.005-3.005a2.5 2.5 0 1 0-3.536-3.536l-3.005 3.005a.5.5 0 0 1-.707 0l-.707-.707a.5.5 0 0 1 0-.707l3.005-3.005zm-6.187 6.187a.5.5 0 0 1 .638-.058l.07.058.706.707a.5.5 0 0 1 .058.638l-.058.07-3.005 3.004a2.5 2.5 0 0 0 3.405 3.658l.13-.122 3.006-3.005a.5.5 0 0 1 .638-.058l.069.058.707.707a.5.5 0 0 1 .058.638l-.058.069-3.005 3.005a4.5 4.5 0 0 1-6.524-6.196l.16-.168 3.005-3.005zm8.132-3.182a.25.25 0 0 1 .353 0l1.061 1.06a.25.25 0 0 1 0 .354l-8.132 8.132a.25.25 0 0 1-.353 0l-1.061-1.06a.25.25 0 0 1 0-.354l8.132-8.132z"></path></svg></span><span>https://github.com/Shrans/GalSites</span></span></span></a></p>
-<h3 id="真红小站失落小站">真红小站(失落小站)</h3>
-<blockquote>
-<p>真红小站（原 失落小站）一个galgame资源站, 收录了大部分的汉化galgame,
-大部分的生肉galgame资源，krkr资源，visual novel，等等。</p>
-</blockquote>
-<p>该站点大陆用户可以非常快速访问，并且无广告，下载速度快速。十分推荐！<br>
-用爱发电这块没得说，是很良心的站点。</p>
-<p><img src="/LimePan/androidGalgame/shinnku.webp"
-alt="站点截图" /><br></p>
-<p><a target="_blank" href="https://shinnku.com/" style="position: relative; display: -webkit-box; display: -webkit-flex; display: -ms-flexbox; display: flex; box-sizing: border-box; -webkit-flex-direction: row; -ms-flex-direction: row; flex-direction: row; -webkit-align-items: center; -webkit-box-align: center; -ms-flex-align: center; align-items: center; width: 390px; min-height: 84px; border-radius: 8px; max-width: 100%; overflow: hidden; margin: 16px auto; padding: 12px 12px 9px 12px; background-color: #F6F6F6;"><span
-class="LinkCard-contents"><span
-style="display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; text-overflow: ellipsis; max-height: 40px; line-height: 1.25; color: #121212;">真红小站</span><span
-style="display: -webkit-box; font-size: 13px; height: 18px; line-height: 18px; color: #999; word-break: break-all; text-overflow: ellipsis; overflow: hidden; -webkit-line-clamp: 1; -webkit-box-orient: vertical;"><span
-style="display: inline-flex; align-items: center;"><svg class="Zi Zi--InsertLink" fill="currentColor" viewBox="0 0 24 24" width="14" height="14"><path d="M13.414 4.222a4.5 4.5 0 1 1 6.364 6.364l-3.005 3.005a.5.5 0 0 1-.707 0l-.707-.707a.5.5 0 0 1 0-.707l3.005-3.005a2.5 2.5 0 1 0-3.536-3.536l-3.005 3.005a.5.5 0 0 1-.707 0l-.707-.707a.5.5 0 0 1 0-.707l3.005-3.005zm-6.187 6.187a.5.5 0 0 1 .638-.058l.07.058.706.707a.5.5 0 0 1 .058.638l-.058.07-3.005 3.004a2.5 2.5 0 0 0 3.405 3.658l.13-.122 3.006-3.005a.5.5 0 0 1 .638-.058l.069.058.707.707a.5.5 0 0 1 .058.638l-.058.069-3.005 3.005a4.5 4.5 0 0 1-6.524-6.196l.16-.168 3.005-3.005zm8.132-3.182a.25.25 0 0 1 .353 0l1.061 1.06a.25.25 0 0 1 0 .354l-8.132 8.132a.25.25 0 0 1-.353 0l-1.061-1.06a.25.25 0 0 1 0-.354l8.132-8.132z"></path></svg></span><span>https://shinnku.com/</span></span></span></a></p>
-<h3 id="梓澪の妙妙屋">梓澪の妙妙屋</h3>
-<div class="admonition fail">
-<p class="admonition-title">
-提示
-</p>
-<p>
-由于奇怪的原因，你可能无法正常访问它，开始前请先准备好合适的网络环境。
-</p>
-</div>
-<p>推荐这个站点的原因和真红小站的原因类似，都是可以高速直链下载。 <br>
-实测可以跑满带宽，唯一的缺点在于可能需要魔法访问。 <br>
-在该网站搜索资源时，你可以使用搜索工具。</p>
-<p><img src="/LimePan/androidGalgame/zi0.webp" alt="站点截图" /><br></p>
-<p>在检索资源时，你需要留意文件名，这会包含游戏的运行引擎，否则你将可能下载解压后也无法打开。</p>
-<p><img src="/LimePan/androidGalgame/zi0_krkr.webp"
-alt="文件都带有后缀 仔细留意游戏运行的引擎" /><br></p>
-<p><a target="_blank" href="https://zi0.cc/" style="position: relative; display: -webkit-box; display: -webkit-flex; display: -ms-flexbox; display: flex; box-sizing: border-box; -webkit-flex-direction: row; -ms-flex-direction: row; flex-direction: row; -webkit-align-items: center; -webkit-box-align: center; -ms-flex-align: center; align-items: center; width: 390px; min-height: 84px; border-radius: 8px; max-width: 100%; overflow: hidden; margin: 16px auto; padding: 12px 12px 9px 12px; background-color: #F6F6F6;"><span
-class="LinkCard-contents"><span
-style="display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; text-overflow: ellipsis; max-height: 40px; line-height: 1.25; color: #121212;">梓澪の妙妙屋</span><span
-style="display: -webkit-box; font-size: 13px; height: 18px; line-height: 18px; color: #999; word-break: break-all; text-overflow: ellipsis; overflow: hidden; -webkit-line-clamp: 1; -webkit-box-orient: vertical;"><span
-style="display: inline-flex; align-items: center;"><svg class="Zi Zi--InsertLink" fill="currentColor" viewBox="0 0 24 24" width="14" height="14"><path d="M13.414 4.222a4.5 4.5 0 1 1 6.364 6.364l-3.005 3.005a.5.5 0 0 1-.707 0l-.707-.707a.5.5 0 0 1 0-.707l3.005-3.005a2.5 2.5 0 1 0-3.536-3.536l-3.005 3.005a.5.5 0 0 1-.707 0l-.707-.707a.5.5 0 0 1 0-.707l3.005-3.005zm-6.187 6.187a.5.5 0 0 1 .638-.058l.07.058.706.707a.5.5 0 0 1 .058.638l-.058.07-3.005 3.004a2.5 2.5 0 0 0 3.405 3.658l.13-.122 3.006-3.005a.5.5 0 0 1 .638-.058l.069.058.707.707a.5.5 0 0 1 .058.638l-.058.069-3.005 3.005a4.5 4.5 0 0 1-6.524-6.196l.16-.168 3.005-3.005zm8.132-3.182a.25.25 0 0 1 .353 0l1.061 1.06a.25.25 0 0 1 0 .354l-8.132 8.132a.25.25 0 0 1-.353 0l-1.061-1.06a.25.25 0 0 1 0-.354l8.132-8.132z"></path></svg></span><span>https://zi0.cc/</span></span></span></a></p>
-<h2 id="什么是krkr2与ons">什么是Krkr2与Ons？</h2>
-<blockquote>
-<p>在视频中由于篇幅限制我无法展开来说明，在这里详细说说。</p>
-</blockquote>
-<div class="admonition fail">
-<p class="admonition-title">
-提示
-</p>
-<p>
-内容由Gemini-3.0-Pro生成。
-</p>
-</div>
-<h3 id="引言手机玩-galgame-的两把万能钥匙">引言：手机玩 Galgame
-的两把“万能钥匙”</h3>
-<p>如果你是一个刚接触
-Galgame（美少女游戏/视觉小说）的玩家，或者想在被窝里用手机推几部 PC
-上的经典大作，你绝对绕不开两个词：<strong>Krkr</strong> 和
-<strong>Ons</strong>。<br></p>
-<p>很多新人会误以为它们是某个具体的游戏，或者是某个下载平台。<strong>错。</strong><br></p>
-<p>简单来说，它们是<strong>模拟器（或解释器）</strong>。PC 上的 Galgame
-是为了 Windows 系统开发的，安卓手机看不懂那些代码。Krkr 和 Ons
-就像是两个“翻译官”，它们在手机上搭建了一个环境，让原本只能在电脑上运行的游戏，得以在手机屏幕上跑起来。<br></p>
-<p>下面我们把这两个概念彻底拆解。<br></p>
-<hr />
-<h3 id="第一部分krkr2-吉里吉里2">第一部分：Krkr2 (吉里吉里2)</h3>
-<h4 id="它的本质是什么">1. 它的本质是什么？</h4>
-<p>在 Galgame 开发圈，有一款非常著名的<strong>游戏引擎</strong>叫
-<strong>Kirikiri (吉里吉里)</strong>。<br> <strong>PC 端：</strong>
-它是开发工具。像《Fate/stay
-night》、《由于世界在之后终结》、《死馆》等无数著名大作，都是用这个引擎写出来的。<br>
-<strong>手机端 (你所理解的 Krkr)：</strong> 指的是一个名为
-<strong>Kirikiroid2 (吉里吉里2模拟器)</strong> 的 APP。<br></p>
-<p><strong>核心逻辑：</strong><br> Kirikiroid2 这个 APP
-做到了在安卓上直接“原生”运行 PC 版 Kirikiri
-引擎的代码。它不是简单的投屏，而是实打实地调用手机 CPU
-去渲染游戏画面和脚本。<br></p>
-<h4 id="如何识别-krkr-游戏">2. 如何识别 Krkr 游戏？</h4>
-<p>当你下载到一个压缩包，解压后看到以下文件特征，它就是 Krkr 游戏：<br>
-核心数据文件后缀为 <strong><code>.xp3</code></strong> (如
-<code>data.xp3</code>, <code>patch.xp3</code>)。<br> 启动文件通常是
-<code>startup.tjs</code> 或 <code>data.xp3</code>。<br> 通常包含
-<code>plugin</code> 文件夹（存放插件）。<br></p>
-<h4 id="krkr-的优缺点">3. Krkr 的优缺点</h4>
-<p><strong>优点（画质与性能）：</strong><br>
-<strong>还原度极高：</strong> 因为它是直接运行原版脚本，所以原本 PC
-上的动态立绘（E-mote）、复杂的粒子特效、菜单交互，在手机上都能完美呈现。<br>
-<strong>资源通用：</strong>
-很多时候，你把电脑上安装好的游戏文件夹直接复制到手机里，就能直接用模拟器打开玩（只要没有加密限制）。<br>
-<strong>缺点（门槛）：</strong><br> <strong>兼容性地狱：</strong>
-不同的游戏用了不同版本的插件，经常会出现“打不开”、“报错”、“乱码”的情况，需要打特定的补丁（Patch）。<br>
-<strong>操作：</strong>
-虽然支持触屏模拟鼠标，但有些复杂的右键菜单操作在手机上并不顺手。<br></p>
-<hr />
-<h3 id="第二部分ons-onscripter">第二部分：Ons (ONScripter)</h3>
-<h4 id="它的本质是什么-1">1. 它的本质是什么？</h4>
-<p>ONS 的全称是 <strong>ONScripter</strong>。它的历史比 Krkr
-更有“极客”味。<br> <strong>起源：</strong> 日本有一个叫 NScripter
-的闭源引擎（曾制作过《月姬》、《寒蝉鸣泣之时》）。<br>
-<strong>开源复刻：</strong> 一位叫 Ogapee 的大神为了让非 Windows
-系统（如 Linux）也能玩这些游戏，写了一个开源的解释器，叫
-<strong>ONScripter</strong>。<br> <strong>移植狂潮：</strong>
-因为它是开源的，各路大神把它移植到了 PSP、塞班、iOS 和安卓上。<br></p>
-<p><strong>核心逻辑：</strong><br> 手机上的 Ons 模拟器（如
-ONScripter-JH,
-ONScripter-Plus），读取的是<strong>经过移植处理</strong>的脚本。这意味着，大部分
-Ons 游戏并非直接拿 PC
-版就能跑，而是经过了“移植组”的修改，把图片压缩、脚本重写，变成了手机能读懂的格式。</p>
-<h4 id="如何识别-ons-游戏">2. 如何识别 Ons 游戏？</h4>
-<p>解压游戏包后，看到以下“三件套”特征，它就是 Ons 游戏：<br>
-<strong><code>0.txt</code></strong> 或
-<strong><code>nscript.dat</code></strong>：这是剧本文件（核心代码）。<br>
-<strong><code>arc.nsa</code></strong>：这是资源包（图片、音乐的压缩包）。<br>
-<strong><code>default.ttf</code></strong>：字体文件（虽然现在模拟器通常自带字体，但游戏包里常有）。<br></p>
-<h4 id="ons-的优缺点">3. Ons 的优缺点</h4>
-<p><strong>优点（稳定与便携）：</strong><br>
-<strong>傻瓜式运行：</strong> 只要文件完整，极少报错。它不需要像 Krkr
-那样折腾各种补丁。<br> <strong>配置要求低：</strong>
-十年前的手机都能流畅运行，因为它显示的通常是静态图片配合文字，极少有复杂的实时渲染。<br>
-<strong>体积小：</strong> 经过移植压缩，几个 G 的游戏可能被压到几百
-M。<br> <strong>缺点（体验阉割）：</strong><br>
-<strong>特效缺失：</strong> 很多原本 PC
-上的动态效果、复杂的动画，在转制成 Ons
-版本时会被不得不删减，变成简单的“图片切换”。<br>
-<strong>画质压缩：</strong>
-为了体积和流畅度，图片分辨率往往较低（早期多为 800x600
-甚至更低）。<br></p>
-<hr />
-<h3 id="第三部分核心区别总结-省流版">第三部分：核心区别总结
-(省流版)</h3>
-<table>
-<thead>
-<tr>
-<th style="text-align: left;">特性</th>
-<th style="text-align: left;">Krkr2 (吉里吉里)</th>
-<th style="text-align: left;">Ons (ONScripter)</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: left;"><strong>文件特征</strong></td>
-<td style="text-align: left;"><code>.xp3</code></td>
-<td style="text-align: left;"><code>0.txt</code>,
-<code>arc.nsa</code></td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>运行原理</strong></td>
-<td style="text-align: left;">接近原生运行 PC 脚本</td>
-<td style="text-align: left;">运行经过移植/重写的脚本</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>画质/特效</strong></td>
-<td style="text-align: left;"><strong>高</strong> (原汁原味)</td>
-<td style="text-align: left;"><strong>中/低</strong> (往往有阉割)</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>折腾程度</strong></td>
-<td style="text-align: left;"><strong>高</strong>
-(需找补丁、解决报错)</td>
-<td style="text-align: left;"><strong>低</strong> (解压即玩)</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>适用年代</strong></td>
-<td style="text-align: left;">2010年后的多数新作</td>
-<td style="text-align: left;">2010年前的老物/经典作</td>
-</tr>
-</tbody>
-</table>
-<hr />
-<h3 id="结语时代的眼泪与传承">结语：时代的眼泪与传承</h3>
-<p>讲透了这两个概念，你实际上看到的是 Galgame
-在移动端的<strong>进化史</strong>。<br></p>
-<p><strong>Ons 是拓荒者：</strong> 在智能手机刚起步、性能不足的年代，Ons
-靠着开源和低配置要求，让无数玩家第一次在被窝里推完了《Clannad》和《Fate》。它是情怀，也是功臣。<br>
-<strong>Krkr 是继承者：</strong>
-随着手机性能暴涨，大家不再满足于看“PPT”，想要 PC 级的动态演出，Krkr
-应运而生，成为了现在的硬核主流。<br></p>
-<p>现在，虽然 <strong>Ren’Py</strong>
-引擎（原生支持安卓）和官方直接发行的安卓版 Galgame 越来越多，但 Krkr 和
-Ons 依然是二次元资源库里两座绕不开的大山。</p>
+<p>那么话不多说，其实很简单，新建个目录，一行代码即可
+<br>首先在<code>hexo-theme-solitude/source/css/</code><br>其实就是你的Solitude主题的<code>source</code>目录下的<code>css</code>目录下创建一个<code>custom</code>文件夹，名称也是随意的<br>接着，使用文本编辑器打开<code>css</code>目录下的<code>index.styl</code><br>在顶部添加这样一行代码。</p>
+<figure class="highlight styl"><table><tr><td class="code"><pre><span class="line"><span class="keyword">@import</span> <span class="string">&#x27;custom/*.css&#x27;</span></span><br></pre></td></tr></table></figure>
+<p>这样，在custom目录下的所有css都会起作用。 即操作完毕。</p>
 <script type="text&#x2F;javascript" src="https://unpkg.com/kity@2.0.4/dist/kity.min.js"></script><script type="text&#x2F;javascript" src="https://unpkg.com/kityminder-core@1.4.50/dist/kityminder.core.min.js"></script><script defer="true" type="text&#x2F;javascript" src="https://unpkg.com/hexo-simple-mindmap@0.8.0/dist/mindmap.min.js"></script><link rel="stylesheet" type="text&#x2F;css" href="https://unpkg.com/hexo-simple-mindmap@0.8.0/dist/mindmap.min.css">]]></content>
       <categories>
         <category>教程</category>
       </categories>
       <tags>
-        <tag>教程</tag>
-        <tag>指南</tag>
-        <tag>入门</tag>
-        <tag>安卓</tag>
-        <tag>资源</tag>
+        <tag>建站</tag>
+        <tag>博客</tag>
+        <tag>Hexo</tag>
       </tags>
   </entry>
   <entry>
@@ -656,12 +416,6 @@ Classic</a>输入你要的函数之后点击“分享”</p>
         <tag>实验室</tag>
         <tag>测试</tag>
       </tags>
-  </entry>
-  <entry>
-    <title>dsh-on-xp</title>
-    <url>/2026/12/06/dsh-on-xp/</url>
-    <content><![CDATA[
-<script type="text&#x2F;javascript" src="https://unpkg.com/kity@2.0.4/dist/kity.min.js"></script><script type="text&#x2F;javascript" src="https://unpkg.com/kityminder-core@1.4.50/dist/kityminder.core.min.js"></script><script defer="true" type="text&#x2F;javascript" src="https://unpkg.com/hexo-simple-mindmap@0.8.0/dist/mindmap.min.js"></script><link rel="stylesheet" type="text&#x2F;css" href="https://unpkg.com/hexo-simple-mindmap@0.8.0/dist/mindmap.min.css">]]></content>
   </entry>
   <entry>
     <title>【持续更新】各大常用MC启动器下载集合</title>
@@ -1094,64 +848,249 @@ href="https://www.bilibili.com/video/BV12BXvYEEx1">点击这里</a>访问原视�
       </tags>
   </entry>
   <entry>
-    <title>Lime-Fork</title>
-    <url>/2025/02/16/lime-fork/</url>
-    <content><![CDATA[<h2 id="起因">起因</h2>
-<p>闲来无事，有时间就把网络上那些爆火的项目通过GithubPages部署到<a
-href="https://LimeBlogs.github.io">LimeBlogs</a>这个域名下了，感谢Github大人！</p>
+    <title>安卓如何使用Tyranor游玩Galgame</title>
+    <url>/2026/02/06/galgameandroid/</url>
+    <content><![CDATA[<h2 id="配套视频教程">配套视频教程</h2>
+<p>我在<a
+href="https://www.bilibili.com/video/BV1xQFkzmEGE/">Bilibili</a>发布了视频教程，欢迎支持我</p>
+<iframe src="//player.bilibili.com/player.html?isOutside=true&amp;aid=116023944548325&amp;bvid=BV1xQFkzmEGE&amp;cid=35868510916&amp;p=1&amp;autoplay=0" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true" width="100%" height="500" scrolling="no" frameborder="0" sandbox="allow-top-navigation allow-same-origin allow-forms allow-scripts">
+</iframe>
+<h2 id="安装tyranor">安装Tyranor</h2>
+<blockquote>
+<p>Tyranor是安卓上的Galgame模拟器，现已支持基于Ons/Krkr2引擎的游戏。基本大众些的Galgame基本都可以运行。</p>
+</blockquote>
+<p><img src="/LimePan/androidGalgame/Tyranor_icon.webp"
+alt="TyranorLogo - 这几把有点糊(我压缩的问题)" /><br></p>
+<p><img src="/LimePan/androidGalgame/tg_ty.webp"
+alt="Telegram Update Log" /><br></p>
+<p>这里给一下官方的Telegram频道，有兴趣的同学可以加入并支持开发者。</p>
+<p><a target="_blank" href="https://t.me/Tyranor" style="position: relative; display: -webkit-box; display: -webkit-flex; display: -ms-flexbox; display: flex; box-sizing: border-box; -webkit-flex-direction: row; -ms-flex-direction: row; flex-direction: row; -webkit-align-items: center; -webkit-box-align: center; -ms-flex-align: center; align-items: center; width: 390px; min-height: 84px; border-radius: 8px; max-width: 100%; overflow: hidden; margin: 16px auto; padding: 12px 12px 9px 12px; background-color: #F6F6F6;"><span
+class="LinkCard-contents"><span
+style="display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; text-overflow: ellipsis; max-height: 40px; line-height: 1.25; color: #121212;">Telegram/tyranor</span><span
+style="display: -webkit-box; font-size: 13px; height: 18px; line-height: 18px; color: #999; word-break: break-all; text-overflow: ellipsis; overflow: hidden; -webkit-line-clamp: 1; -webkit-box-orient: vertical;"><span
+style="display: inline-flex; align-items: center;"><svg class="Zi Zi--InsertLink" fill="currentColor" viewBox="0 0 24 24" width="14" height="14"><path d="M13.414 4.222a4.5 4.5 0 1 1 6.364 6.364l-3.005 3.005a.5.5 0 0 1-.707 0l-.707-.707a.5.5 0 0 1 0-.707l3.005-3.005a2.5 2.5 0 1 0-3.536-3.536l-3.005 3.005a.5.5 0 0 1-.707 0l-.707-.707a.5.5 0 0 1 0-.707l3.005-3.005zm-6.187 6.187a.5.5 0 0 1 .638-.058l.07.058.706.707a.5.5 0 0 1 .058.638l-.058.07-3.005 3.004a2.5 2.5 0 0 0 3.405 3.658l.13-.122 3.006-3.005a.5.5 0 0 1 .638-.058l.069.058.707.707a.5.5 0 0 1 .058.638l-.058.069-3.005 3.005a4.5 4.5 0 0 1-6.524-6.196l.16-.168 3.005-3.005zm8.132-3.182a.25.25 0 0 1 .353 0l1.061 1.06a.25.25 0 0 1 0 .354l-8.132 8.132a.25.25 0 0 1-.353 0l-1.061-1.06a.25.25 0 0 1 0-.354l8.132-8.132z"></path></svg></span><span>https://t.me/Tyranor</span></span></span></a></p>
+<p>当然，如果你无合适的网络环境，我也提供了蓝奏云链接供你下载。</p>
+<p><a target="_blank" href="https://lime.lanzout.com/ieuyZ3hysbgf" style="position: relative; display: -webkit-box; display: -webkit-flex; display: -ms-flexbox; display: flex; box-sizing: border-box; -webkit-flex-direction: row; -ms-flex-direction: row; flex-direction: row; -webkit-align-items: center; -webkit-box-align: center; -ms-flex-align: center; align-items: center; width: 390px; min-height: 84px; border-radius: 8px; max-width: 100%; overflow: hidden; margin: 16px auto; padding: 12px 12px 9px 12px; background-color: #F6F6F6;"><span
+class="LinkCard-contents"><span
+style="display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; text-overflow: ellipsis; max-height: 40px; line-height: 1.25; color: #121212;">蓝奏云/Tyranor2.3.4</span><span
+style="display: -webkit-box; font-size: 13px; height: 18px; line-height: 18px; color: #999; word-break: break-all; text-overflow: ellipsis; overflow: hidden; -webkit-line-clamp: 1; -webkit-box-orient: vertical;"><span
+style="display: inline-flex; align-items: center;"><svg class="Zi Zi--InsertLink" fill="currentColor" viewBox="0 0 24 24" width="14" height="14"><path d="M13.414 4.222a4.5 4.5 0 1 1 6.364 6.364l-3.005 3.005a.5.5 0 0 1-.707 0l-.707-.707a.5.5 0 0 1 0-.707l3.005-3.005a2.5 2.5 0 1 0-3.536-3.536l-3.005 3.005a.5.5 0 0 1-.707 0l-.707-.707a.5.5 0 0 1 0-.707l3.005-3.005zm-6.187 6.187a.5.5 0 0 1 .638-.058l.07.058.706.707a.5.5 0 0 1 .058.638l-.058.07-3.005 3.004a2.5 2.5 0 0 0 3.405 3.658l.13-.122 3.006-3.005a.5.5 0 0 1 .638-.058l.069.058.707.707a.5.5 0 0 1 .058.638l-.058.069-3.005 3.005a4.5 4.5 0 0 1-6.524-6.196l.16-.168 3.005-3.005zm8.132-3.182a.25.25 0 0 1 .353 0l1.061 1.06a.25.25 0 0 1 0 .354l-8.132 8.132a.25.25 0 0 1-.353 0l-1.061-1.06a.25.25 0 0 1 0-.354l8.132-8.132z"></path></svg></span><span>https://lime.lanzout.com/ieuyZ3hysbgf</span></span></span></a></p>
+<p>安装之后使用<code>MT管理器</code>打开压缩包，然后选择安装包安装即可。</p>
+<p><img src="/LimePan/androidGalgame/install_ty.webp"
+alt="h2 install" /><br></p>
+<h2 id="获取更多资源">获取更多资源</h2>
+<p>Galgame资源你可以从很多地方获取，接下来我会提供些你可能用的到的网站去获取<code>Krkr2/Ons</code>移植过的Galgame资源。<br></p>
+<div class="admonition todo">
+<p class="admonition-title">
+提示
+</p>
+<p>
+视频中有许多内容我没有提到，一个是因为平台敏感缘故，还有原因是Galgame无需太过出圈，只留给真正感兴趣的同学。
+</p>
+</div>
+<h3 id="galsites">GalSites</h3>
+<blockquote>
+<p>免费GalGame资源站目录，收录了诸多免费的gal资源站，是一个收藏夹类的项目。</p>
+</blockquote>
 <div class="admonition fail">
+<p class="admonition-title">
+提示
+</p>
 <p>
-该页面仅仅收录我存档的项目，不会注明Github的项目地址。
+由于奇怪的原因，你可能无法正常访问Github，开始前请先准备好合适的网络环境。
 </p>
 </div>
-<div class="admonition info">
-<p>
-你依旧可以试图在Bing搜索关键词以查找Github的项目地址，这很轻松，真的。
-</p>
-</div>
-<h3 id="人生重开模拟器">人生重开模拟器</h3>
-<p>顾名思义，一个n年前就有许多B站Up玩过的游戏<br>在Github搜索后发现没有静态页面的仓库，不方便fork，于是git了下来自己把静态的页面搬上来GithubPages。<br><a
-href="https://limeblogs.github.io/Echo-Loop/">点我访问</a></p>
-<h3 id="ubc2-资料参闻馆">ubc2 资料参闻馆</h3>
+<p><img src="/LimePan/androidGalgame/galsites.webp"
+alt="站点截图" /><br></p>
+<p><a target="_blank" href="https://github.com/Shrans/GalSites" style="position: relative; display: -webkit-box; display: -webkit-flex; display: -ms-flexbox; display: flex; box-sizing: border-box; -webkit-flex-direction: row; -ms-flex-direction: row; flex-direction: row; -webkit-align-items: center; -webkit-box-align: center; -ms-flex-align: center; align-items: center; width: 390px; min-height: 84px; border-radius: 8px; max-width: 100%; overflow: hidden; margin: 16px auto; padding: 12px 12px 9px 12px; background-color: #F6F6F6;"><span
+class="LinkCard-contents"><span
+style="display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; text-overflow: ellipsis; max-height: 40px; line-height: 1.25; color: #121212;">Github/Galsites</span><span
+style="display: -webkit-box; font-size: 13px; height: 18px; line-height: 18px; color: #999; word-break: break-all; text-overflow: ellipsis; overflow: hidden; -webkit-line-clamp: 1; -webkit-box-orient: vertical;"><span
+style="display: inline-flex; align-items: center;"><svg class="Zi Zi--InsertLink" fill="currentColor" viewBox="0 0 24 24" width="14" height="14"><path d="M13.414 4.222a4.5 4.5 0 1 1 6.364 6.364l-3.005 3.005a.5.5 0 0 1-.707 0l-.707-.707a.5.5 0 0 1 0-.707l3.005-3.005a2.5 2.5 0 1 0-3.536-3.536l-3.005 3.005a.5.5 0 0 1-.707 0l-.707-.707a.5.5 0 0 1 0-.707l3.005-3.005zm-6.187 6.187a.5.5 0 0 1 .638-.058l.07.058.706.707a.5.5 0 0 1 .058.638l-.058.07-3.005 3.004a2.5 2.5 0 0 0 3.405 3.658l.13-.122 3.006-3.005a.5.5 0 0 1 .638-.058l.069.058.707.707a.5.5 0 0 1 .058.638l-.058.069-3.005 3.005a4.5 4.5 0 0 1-6.524-6.196l.16-.168 3.005-3.005zm8.132-3.182a.25.25 0 0 1 .353 0l1.061 1.06a.25.25 0 0 1 0 .354l-8.132 8.132a.25.25 0 0 1-.353 0l-1.061-1.06a.25.25 0 0 1 0-.354l8.132-8.132z"></path></svg></span><span>https://github.com/Shrans/GalSites</span></span></span></a></p>
+<h3 id="真红小站失落小站">真红小站(失落小站)</h3>
+<blockquote>
+<p>真红小站（原 失落小站）一个galgame资源站, 收录了大部分的汉化galgame,
+大部分的生肉galgame资源，krkr资源，visual novel，等等。</p>
+</blockquote>
+<p>该站点大陆用户可以非常快速访问，并且无广告，下载速度快速。十分推荐！<br>
+用爱发电这块没得说，是很良心的站点。</p>
+<p><img src="/LimePan/androidGalgame/shinnku.webp"
+alt="站点截图" /><br></p>
+<p><a target="_blank" href="https://shinnku.com/" style="position: relative; display: -webkit-box; display: -webkit-flex; display: -ms-flexbox; display: flex; box-sizing: border-box; -webkit-flex-direction: row; -ms-flex-direction: row; flex-direction: row; -webkit-align-items: center; -webkit-box-align: center; -ms-flex-align: center; align-items: center; width: 390px; min-height: 84px; border-radius: 8px; max-width: 100%; overflow: hidden; margin: 16px auto; padding: 12px 12px 9px 12px; background-color: #F6F6F6;"><span
+class="LinkCard-contents"><span
+style="display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; text-overflow: ellipsis; max-height: 40px; line-height: 1.25; color: #121212;">真红小站</span><span
+style="display: -webkit-box; font-size: 13px; height: 18px; line-height: 18px; color: #999; word-break: break-all; text-overflow: ellipsis; overflow: hidden; -webkit-line-clamp: 1; -webkit-box-orient: vertical;"><span
+style="display: inline-flex; align-items: center;"><svg class="Zi Zi--InsertLink" fill="currentColor" viewBox="0 0 24 24" width="14" height="14"><path d="M13.414 4.222a4.5 4.5 0 1 1 6.364 6.364l-3.005 3.005a.5.5 0 0 1-.707 0l-.707-.707a.5.5 0 0 1 0-.707l3.005-3.005a2.5 2.5 0 1 0-3.536-3.536l-3.005 3.005a.5.5 0 0 1-.707 0l-.707-.707a.5.5 0 0 1 0-.707l3.005-3.005zm-6.187 6.187a.5.5 0 0 1 .638-.058l.07.058.706.707a.5.5 0 0 1 .058.638l-.058.07-3.005 3.004a2.5 2.5 0 0 0 3.405 3.658l.13-.122 3.006-3.005a.5.5 0 0 1 .638-.058l.069.058.707.707a.5.5 0 0 1 .058.638l-.058.069-3.005 3.005a4.5 4.5 0 0 1-6.524-6.196l.16-.168 3.005-3.005zm8.132-3.182a.25.25 0 0 1 .353 0l1.061 1.06a.25.25 0 0 1 0 .354l-8.132 8.132a.25.25 0 0 1-.353 0l-1.061-1.06a.25.25 0 0 1 0-.354l8.132-8.132z"></path></svg></span><span>https://shinnku.com/</span></span></span></a></p>
+<h3 id="梓澪の妙妙屋">梓澪の妙妙屋</h3>
 <div class="admonition fail">
+<p class="admonition-title">
+提示
+</p>
 <p>
-该页面内容可能引人不适！
+由于奇怪的原因，你可能无法正常访问它，开始前请先准备好合适的网络环境。
 </p>
 </div>
-<p>该网站专注于保存B站上因审核、版权或其他原因被删除的视频，尤其是小众、猎奇或带有“精神污染”标签的作品。<br>早期的创价类视频也在此存档，可能是因为用的Github的缘故，导致视频全部都是240P。<br><a
-href="https://limeblogs.github.io/ubc2/">点我访问</a></p>
-<h3 id="tang-love-汤汤好梦">tang-love 汤汤好梦</h3>
+<p>推荐这个站点的原因和真红小站的原因类似，都是可以高速直链下载。 <br>
+实测可以跑满带宽，唯一的缺点在于可能需要魔法访问。 <br>
+在该网站搜索资源时，你可以使用搜索工具。</p>
+<p><img src="/LimePan/androidGalgame/zi0.webp" alt="站点截图" /><br></p>
+<p>在检索资源时，你需要留意文件名，这会包含游戏的运行引擎，否则你将可能下载解压后也无法打开。</p>
+<p><img src="/LimePan/androidGalgame/zi0_krkr.webp"
+alt="文件都带有后缀 仔细留意游戏运行的引擎" /><br></p>
+<p><a target="_blank" href="https://zi0.cc/" style="position: relative; display: -webkit-box; display: -webkit-flex; display: -ms-flexbox; display: flex; box-sizing: border-box; -webkit-flex-direction: row; -ms-flex-direction: row; flex-direction: row; -webkit-align-items: center; -webkit-box-align: center; -ms-flex-align: center; align-items: center; width: 390px; min-height: 84px; border-radius: 8px; max-width: 100%; overflow: hidden; margin: 16px auto; padding: 12px 12px 9px 12px; background-color: #F6F6F6;"><span
+class="LinkCard-contents"><span
+style="display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; text-overflow: ellipsis; max-height: 40px; line-height: 1.25; color: #121212;">梓澪の妙妙屋</span><span
+style="display: -webkit-box; font-size: 13px; height: 18px; line-height: 18px; color: #999; word-break: break-all; text-overflow: ellipsis; overflow: hidden; -webkit-line-clamp: 1; -webkit-box-orient: vertical;"><span
+style="display: inline-flex; align-items: center;"><svg class="Zi Zi--InsertLink" fill="currentColor" viewBox="0 0 24 24" width="14" height="14"><path d="M13.414 4.222a4.5 4.5 0 1 1 6.364 6.364l-3.005 3.005a.5.5 0 0 1-.707 0l-.707-.707a.5.5 0 0 1 0-.707l3.005-3.005a2.5 2.5 0 1 0-3.536-3.536l-3.005 3.005a.5.5 0 0 1-.707 0l-.707-.707a.5.5 0 0 1 0-.707l3.005-3.005zm-6.187 6.187a.5.5 0 0 1 .638-.058l.07.058.706.707a.5.5 0 0 1 .058.638l-.058.07-3.005 3.004a2.5 2.5 0 0 0 3.405 3.658l.13-.122 3.006-3.005a.5.5 0 0 1 .638-.058l.069.058.707.707a.5.5 0 0 1 .058.638l-.058.069-3.005 3.005a4.5 4.5 0 0 1-6.524-6.196l.16-.168 3.005-3.005zm8.132-3.182a.25.25 0 0 1 .353 0l1.061 1.06a.25.25 0 0 1 0 .354l-8.132 8.132a.25.25 0 0 1-.353 0l-1.061-1.06a.25.25 0 0 1 0-.354l8.132-8.132z"></path></svg></span><span>https://zi0.cc/</span></span></span></a></p>
+<h2 id="什么是krkr2与ons">什么是Krkr2与Ons？</h2>
+<blockquote>
+<p>在视频中由于篇幅限制我无法展开来说明，在这里详细说说。</p>
+</blockquote>
 <div class="admonition fail">
+<p class="admonition-title">
+提示
+</p>
 <p>
-超喜欢的一个页面！<br>好可爱૧(●´৺`●)૭
+内容由Gemini-3.0-Pro生成。
 </p>
 </div>
-<p>汤汤好梦的一个表白html页面，在抖音火炸了，许多人倒卖，一个很治愈的页面，将此fork到我的github域名下。<br><a
-href="https://limeblogs.github.io/tang-love/">点我访问</a></p>
-<h3 id="limelinks">LimeLinks</h3>
-<div class="admonition info">
-<p>
-该页面没有描述
-</p>
-</div>
-<p>/LimeLinks</p>
-<h3 id="masturbation-helper">Masturbation-Helper</h3>
-<div class="admonition info">
-<p>
-该页面没有描述，请自行访问
-</p>
-</div>
-<p><a
-href="https://limeblogs.github.io/Masturbation-Helper/">点我直达</a></p>
+<h3 id="引言手机玩-galgame-的两把万能钥匙">引言：手机玩 Galgame
+的两把“万能钥匙”</h3>
+<p>如果你是一个刚接触
+Galgame（美少女游戏/视觉小说）的玩家，或者想在被窝里用手机推几部 PC
+上的经典大作，你绝对绕不开两个词：<strong>Krkr</strong> 和
+<strong>Ons</strong>。<br></p>
+<p>很多新人会误以为它们是某个具体的游戏，或者是某个下载平台。<strong>错。</strong><br></p>
+<p>简单来说，它们是<strong>模拟器（或解释器）</strong>。PC 上的 Galgame
+是为了 Windows 系统开发的，安卓手机看不懂那些代码。Krkr 和 Ons
+就像是两个“翻译官”，它们在手机上搭建了一个环境，让原本只能在电脑上运行的游戏，得以在手机屏幕上跑起来。<br></p>
+<p>下面我们把这两个概念彻底拆解。<br></p>
+<hr />
+<h3 id="第一部分krkr2-吉里吉里2">第一部分：Krkr2 (吉里吉里2)</h3>
+<h4 id="它的本质是什么">1. 它的本质是什么？</h4>
+<p>在 Galgame 开发圈，有一款非常著名的<strong>游戏引擎</strong>叫
+<strong>Kirikiri (吉里吉里)</strong>。<br> <strong>PC 端：</strong>
+它是开发工具。像《Fate/stay
+night》、《由于世界在之后终结》、《死馆》等无数著名大作，都是用这个引擎写出来的。<br>
+<strong>手机端 (你所理解的 Krkr)：</strong> 指的是一个名为
+<strong>Kirikiroid2 (吉里吉里2模拟器)</strong> 的 APP。<br></p>
+<p><strong>核心逻辑：</strong><br> Kirikiroid2 这个 APP
+做到了在安卓上直接“原生”运行 PC 版 Kirikiri
+引擎的代码。它不是简单的投屏，而是实打实地调用手机 CPU
+去渲染游戏画面和脚本。<br></p>
+<h4 id="如何识别-krkr-游戏">2. 如何识别 Krkr 游戏？</h4>
+<p>当你下载到一个压缩包，解压后看到以下文件特征，它就是 Krkr 游戏：<br>
+核心数据文件后缀为 <strong><code>.xp3</code></strong> (如
+<code>data.xp3</code>, <code>patch.xp3</code>)。<br> 启动文件通常是
+<code>startup.tjs</code> 或 <code>data.xp3</code>。<br> 通常包含
+<code>plugin</code> 文件夹（存放插件）。<br></p>
+<h4 id="krkr-的优缺点">3. Krkr 的优缺点</h4>
+<p><strong>优点（画质与性能）：</strong><br>
+<strong>还原度极高：</strong> 因为它是直接运行原版脚本，所以原本 PC
+上的动态立绘（E-mote）、复杂的粒子特效、菜单交互，在手机上都能完美呈现。<br>
+<strong>资源通用：</strong>
+很多时候，你把电脑上安装好的游戏文件夹直接复制到手机里，就能直接用模拟器打开玩（只要没有加密限制）。<br>
+<strong>缺点（门槛）：</strong><br> <strong>兼容性地狱：</strong>
+不同的游戏用了不同版本的插件，经常会出现“打不开”、“报错”、“乱码”的情况，需要打特定的补丁（Patch）。<br>
+<strong>操作：</strong>
+虽然支持触屏模拟鼠标，但有些复杂的右键菜单操作在手机上并不顺手。<br></p>
+<hr />
+<h3 id="第二部分ons-onscripter">第二部分：Ons (ONScripter)</h3>
+<h4 id="它的本质是什么-1">1. 它的本质是什么？</h4>
+<p>ONS 的全称是 <strong>ONScripter</strong>。它的历史比 Krkr
+更有“极客”味。<br> <strong>起源：</strong> 日本有一个叫 NScripter
+的闭源引擎（曾制作过《月姬》、《寒蝉鸣泣之时》）。<br>
+<strong>开源复刻：</strong> 一位叫 Ogapee 的大神为了让非 Windows
+系统（如 Linux）也能玩这些游戏，写了一个开源的解释器，叫
+<strong>ONScripter</strong>。<br> <strong>移植狂潮：</strong>
+因为它是开源的，各路大神把它移植到了 PSP、塞班、iOS 和安卓上。<br></p>
+<p><strong>核心逻辑：</strong><br> 手机上的 Ons 模拟器（如
+ONScripter-JH,
+ONScripter-Plus），读取的是<strong>经过移植处理</strong>的脚本。这意味着，大部分
+Ons 游戏并非直接拿 PC
+版就能跑，而是经过了“移植组”的修改，把图片压缩、脚本重写，变成了手机能读懂的格式。</p>
+<h4 id="如何识别-ons-游戏">2. 如何识别 Ons 游戏？</h4>
+<p>解压游戏包后，看到以下“三件套”特征，它就是 Ons 游戏：<br>
+<strong><code>0.txt</code></strong> 或
+<strong><code>nscript.dat</code></strong>：这是剧本文件（核心代码）。<br>
+<strong><code>arc.nsa</code></strong>：这是资源包（图片、音乐的压缩包）。<br>
+<strong><code>default.ttf</code></strong>：字体文件（虽然现在模拟器通常自带字体，但游戏包里常有）。<br></p>
+<h4 id="ons-的优缺点">3. Ons 的优缺点</h4>
+<p><strong>优点（稳定与便携）：</strong><br>
+<strong>傻瓜式运行：</strong> 只要文件完整，极少报错。它不需要像 Krkr
+那样折腾各种补丁。<br> <strong>配置要求低：</strong>
+十年前的手机都能流畅运行，因为它显示的通常是静态图片配合文字，极少有复杂的实时渲染。<br>
+<strong>体积小：</strong> 经过移植压缩，几个 G 的游戏可能被压到几百
+M。<br> <strong>缺点（体验阉割）：</strong><br>
+<strong>特效缺失：</strong> 很多原本 PC
+上的动态效果、复杂的动画，在转制成 Ons
+版本时会被不得不删减，变成简单的“图片切换”。<br>
+<strong>画质压缩：</strong>
+为了体积和流畅度，图片分辨率往往较低（早期多为 800x600
+甚至更低）。<br></p>
+<hr />
+<h3 id="第三部分核心区别总结-省流版">第三部分：核心区别总结
+(省流版)</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">特性</th>
+<th style="text-align: left;">Krkr2 (吉里吉里)</th>
+<th style="text-align: left;">Ons (ONScripter)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>文件特征</strong></td>
+<td style="text-align: left;"><code>.xp3</code></td>
+<td style="text-align: left;"><code>0.txt</code>,
+<code>arc.nsa</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>运行原理</strong></td>
+<td style="text-align: left;">接近原生运行 PC 脚本</td>
+<td style="text-align: left;">运行经过移植/重写的脚本</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>画质/特效</strong></td>
+<td style="text-align: left;"><strong>高</strong> (原汁原味)</td>
+<td style="text-align: left;"><strong>中/低</strong> (往往有阉割)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>折腾程度</strong></td>
+<td style="text-align: left;"><strong>高</strong>
+(需找补丁、解决报错)</td>
+<td style="text-align: left;"><strong>低</strong> (解压即玩)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>适用年代</strong></td>
+<td style="text-align: left;">2010年后的多数新作</td>
+<td style="text-align: left;">2010年前的老物/经典作</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="结语时代的眼泪与传承">结语：时代的眼泪与传承</h3>
+<p>讲透了这两个概念，你实际上看到的是 Galgame
+在移动端的<strong>进化史</strong>。<br></p>
+<p><strong>Ons 是拓荒者：</strong> 在智能手机刚起步、性能不足的年代，Ons
+靠着开源和低配置要求，让无数玩家第一次在被窝里推完了《Clannad》和《Fate》。它是情怀，也是功臣。<br>
+<strong>Krkr 是继承者：</strong>
+随着手机性能暴涨，大家不再满足于看“PPT”，想要 PC 级的动态演出，Krkr
+应运而生，成为了现在的硬核主流。<br></p>
+<p>现在，虽然 <strong>Ren’Py</strong>
+引擎（原生支持安卓）和官方直接发行的安卓版 Galgame 越来越多，但 Krkr 和
+Ons 依然是二次元资源库里两座绕不开的大山。</p>
 <script type="text&#x2F;javascript" src="https://unpkg.com/kity@2.0.4/dist/kity.min.js"></script><script type="text&#x2F;javascript" src="https://unpkg.com/kityminder-core@1.4.50/dist/kityminder.core.min.js"></script><script defer="true" type="text&#x2F;javascript" src="https://unpkg.com/hexo-simple-mindmap@0.8.0/dist/mindmap.min.js"></script><link rel="stylesheet" type="text&#x2F;css" href="https://unpkg.com/hexo-simple-mindmap@0.8.0/dist/mindmap.min.css">]]></content>
       <categories>
-        <category>Github</category>
+        <category>教程</category>
       </categories>
       <tags>
-        <tag>Github</tag>
+        <tag>教程</tag>
+        <tag>指南</tag>
+        <tag>入门</tag>
         <tag>资源</tag>
-        <tag>Fork</tag>
-        <tag>项目</tag>
+        <tag>安卓</tag>
       </tags>
   </entry>
   <entry>
@@ -1326,374 +1265,64 @@ Gemini模型，而且没用配置预设和正则的情况下发生的</strong> <
       </tags>
   </entry>
   <entry>
-    <title>【入坑指南】Phira完整入坑指南！</title>
-    <url>/2025/05/20/phira/</url>
-    <content><![CDATA[<h2 id="准备工作">准备工作</h2>
-<p>一个可以使用QQ邮箱的QQ或者任意其它邮箱，用于注册和登陆Phira。</p>
-<h3 id="phira-介绍">Phira-介绍</h3>
-<blockquote>
-<p>Phira是在Phigros源码的基础上开发的一款非商业社区性音游，是Phigros最大的第三方社区<br>你可以<a
-href="https://github.com/TeamFlos/phira">点我</a>跳转到它的官方Github.</p>
-</blockquote>
-<blockquote>
-<p>该应用支持Windows, Android, iOS, MacOS,
-甚至Linux！？该篇目篇幅有限，只写了安卓端的下载教程，软件内的使用方法通用。</p>
-</blockquote>
-<blockquote>
-<p>iOS最简单的下载方法就是使用外区AppleID登陆Appstore后下载，没有可以考虑自行下载ipa包签名安装。</p>
-</blockquote>
-<h2 id="下载phira">下载Phira</h2>
-<p>每个平台都可以下载并游玩Phira，最简单的方法的通过Github
-Releases下载，本站也提供镜像的下载页面。</p>
-<h3 id="通过github">通过Github</h3>
+    <title>Lime-Fork</title>
+    <url>/2025/02/16/lime-fork/</url>
+    <content><![CDATA[<h2 id="起因">起因</h2>
+<p>闲来无事，有时间就把网络上那些爆火的项目通过GithubPages部署到<a
+href="https://LimeBlogs.github.io">LimeBlogs</a>这个域名下了，感谢Github大人！</p>
 <div class="admonition fail">
-<p class="admonition-title">
-提示
-</p>
 <p>
-使用Github下载需要您拥有一个良好的网络环境，说人话，就是大陆用户不方便下载（大多数）
+该页面仅仅收录我存档的项目，不会注明Github的项目地址。
 </p>
 </div>
-<p><a
-href="https://github.com/TeamFlos/phira/releases/">点我</a>跳转至下载页面，跳转后选择与自己设备相符的版本下载即可（iOS需要签名后安装）</p>
-<p><img src="/LimePan/Phira/phira_download.webp"
-alt="Github发行版界面预览" /><br></p>
-<h3 id="通过第三方镜像下载">通过第三方镜像下载</h3>
-<blockquote>
-<p>Github在中国的速度实在是一坨，谢天谢地，总有救世主愿意无私为大家搭建镜像，这可以很快提升下载速度。</p>
-</blockquote>
-<h4 id="dmocken的phira下载站">Dmocken的Phira下载站</h4>
-<p><a
-href="http://60.205.141.124:5244/Phira游戏本体/">点我</a>跳转至镜像下载页面，跳转后选择与自己设备相符的版本下载即可（iOS需要签名后安装）</p>
-<p><img src="/LimePan/Phira/phira_download_mirror.webp"
-alt="Dmocken镜像页预览" /><br></p>
-<h2 id="注册并登陆phira">注册并登陆Phira</h2>
-<p>Phira在不登陆的情况下无法使用谱面社区（无法在线下载谱面）和上传成绩，因此，你需要注册一个Phira账号以正常使用Phira。</p>
-<p><img src="/LimePan/Phira/mainmenu-not-login.webp"
-alt="首次进入Phira预览" /><br></p>
-<blockquote>
-<p>点击右上角的头像按钮</p>
-</blockquote>
-<p><img src="/LimePan/Phira/Signin.webp" alt="登陆界面预览" /><br></p>
-<blockquote>
-<p>点击下方注册按钮，填写你的邮箱和你要注册的账号密码，密码满足8位有英文数字就行。</p>
-</blockquote>
-<blockquote>
-<p>之后打开你的邮箱，查看邮件，如果收件箱没有可以在垃圾邮件里查看Phira的注册验证邮件</p>
-</blockquote>
-<p>如果一切顺利，那么你应该就可以使用你所填写的密码和账号登陆了。</p>
-<h2 id="phira的使用">Phira的使用</h2>
-<h3 id="调整延迟">调整延迟</h3>
-<blockquote>
-<p>你可以点击主界面右下角的“设置”，然后切换至音频选项卡以调整延迟。</p>
-</blockquote>
-<p><img src="/LimePan/Phira/change_delay.webp" alt="调整延迟" /><br></p>
-<h3 id="下载谱面">下载谱面</h3>
-<blockquote>
-<p>你需要知道的是“未上架”的谱面数量远高于“上架”的谱面数量，且“未上架”的谱面无法增长rks</p>
-</blockquote>
-<p><img src="/LimePan/Phira/putaway.webp" alt="上架" /><br></p>
-<p><img src="/LimePan/Phira/not_putaway.webp" alt="未上架" /><br></p>
-<p>挑一首你喜欢的铺子，进入后下载直接开打即可</p>
-<h3 id="导入">导入</h3>
-<p>Phira支持导入自定义谱面和自定义音符资源包，向下查看具体操作。</p>
-<div class="admonition note">
-<p class="admonition-title">
-提示
-</p>
+<div class="admonition info">
 <p>
-你需要自己提前下载好谱面/资源包文件！
+你依旧可以试图在Bing搜索关键词以查找Github的项目地址，这很轻松，真的。
 </p>
 </div>
-<h4 id="导入资源包">导入资源包</h4>
-<blockquote>
-<p>在主界面点击“资源包”选项卡，然后点击“＋”号，选择资源包文件即可</p>
-</blockquote>
-<p><img src="/LimePan/Phira/respack.webp" alt="资源包" /><br></p>
-<p><img src="/LimePan/Phira/pack_file_import.webp"
-alt="导入资源包" /><br></p>
-<h4 id="导入谱面">导入谱面</h4>
-<blockquote>
-<p>在“谱面库”选项卡，单击右上角的“导入”按钮，后选择你的zip谱面文件即可，与资源包导入同理。</p>
-</blockquote>
-<p><img src="/LimePan/Phira/local.webp" alt="本地谱面" /><br></p>
-<p><img src="/LimePan/Phira/puzi_file_import.webp"
-alt="导入本地谱面" /><br></p>
-<h3 id="phira练习功能">Phira“练习”功能</h3>
-<blockquote>
-<p>Phira具有非常强大的练习功能，支持对铺子变速和自定义开头与结尾。</p>
-</blockquote>
-<hr />
-<p><strong>在铺子的详情页</strong>单击右上角三个点</p>
-<p><img src="/LimePan/Phira/puzi.webp" alt="详情" /><br></p>
-<p>然后点击练习，你就可以进入练习模式。</p>
-<p><img src="/LimePan/Phira/practice.webp" alt="练习页面" /><br></p>
-<h2 id="寻找第三方资源">寻找第三方资源</h2>
-<div class="admonition note">
-<p class="admonition-title">
-提示
-</p>
-<p>
-该页面还在建设中，期待后续更新。
-</p>
-</div>
-<h3 id="phizone">Phizone</h3>
-<blockquote>
-<p>PhiZone是一个提供Phigros谱面二创资源的平台，需要注册并同意服务条款才能使用。<br>来自-<a
-href="https://wiki.xhsr.org.cn/PhiZone">吾萌百科</a></p>
-</blockquote>
-<hr />
-<p>你可以在这里下载许多谱面，貌似登陆后才可以使用并下载？ <br> <a
-href="https://www.phi.zone/">点我出发</a></p>
-<h3 id="prprblog">prprBlog</h3>
-<blockquote>
-<p>该网站收录了许多的免费音符资源包，无需登陆即可免费下载</p>
-</blockquote>
-<p><a href="https://prprblog.kevin2106.top/">点我出发</a></p>
-<h3 id="phira官方文档">Phira官方文档</h3>
-<blockquote>
-<p>此站点为Phira的官方文档，包含许多小白开发者可能会遇到的问题</p>
-</blockquote>
-<p><a
-href="https://teamflos.github.io/phira-docs/index.html">点我出发</a></p>
-<h3 id="phitogether">Phitogether</h3>
-<blockquote>
-<p>该站点为Phigros的在线版网页社区，可以在线游玩自制谱，甚至可以自己导入本地谱面进行游玩。</p>
-</blockquote>
-<p><a href="https://phitogether.fun/">点我出发</a></p>
-<h3 id="rephiedit">Re:PhiEdit</h3>
+<h3 id="人生重开模拟器">人生重开模拟器</h3>
+<p>顾名思义，一个n年前就有许多B站Up玩过的游戏<br>在Github搜索后发现没有静态页面的仓库，不方便fork，于是git了下来自己把静态的页面搬上来GithubPages。<br><a
+href="https://limeblogs.github.io/Echo-Loop/">点我访问</a></p>
+<h3 id="ubc2-资料参闻馆">ubc2 资料参闻馆</h3>
 <div class="admonition fail">
-<p class="admonition-title">
-提示
-</p>
 <p>
-该工具只存在Windows版本！
+该页面内容可能引人不适！
 </p>
 </div>
-<blockquote>
-<p>Re’:’PhiEdit，简称RPE，是由cmdysj开发的Phigros谱面制作软件。</p>
-</blockquote>
-<p>这是一款非常强大的自制谱制作器，你可以通过Wiki页面的下载链接下载 <br>
-<a href="https://pgrfm.miraheze.org/wiki/Re:PhiEdit">点我出发</a></p>
-<h3 id="open-phiedit">Open-PhiEdit</h3>
+<p>该网站专注于保存B站上因审核、版权或其他原因被删除的视频，尤其是小众、猎奇或带有“精神污染”标签的作品。<br>早期的创价类视频也在此存档，可能是因为用的Github的缘故，导致视频全部都是240P。<br><a
+href="https://limeblogs.github.io/ubc2/">点我访问</a></p>
+<h3 id="tang-love-汤汤好梦">tang-love 汤汤好梦</h3>
 <div class="admonition fail">
-<p class="admonition-title">
-提示
-</p>
 <p>
-该工具只存在Windows版本！该软件使用Electron框架编写，也许你可以自己考虑编译构建其它平台的版本？
+超喜欢的一个页面！<br>好可爱૧(●´৺`●)૭
 </p>
 </div>
-<blockquote>
-<p>一款十分简洁的开源谱面制作工具</p>
-</blockquote>
+<p>汤汤好梦的一个表白html页面，在抖音火炸了，许多人倒卖，一个很治愈的页面，将此fork到我的github域名下。<br><a
+href="https://limeblogs.github.io/tang-love/">点我访问</a></p>
+<h3 id="limelinks">LimeLinks</h3>
+<div class="admonition info">
+<p>
+该页面没有描述
+</p>
+</div>
+<p>/LimeLinks</p>
+<h3 id="masturbation-helper">Masturbation-Helper</h3>
+<div class="admonition info">
+<p>
+该页面没有描述，请自行访问
+</p>
+</div>
 <p><a
-href="https://github.com/cbs001/open-phiedit/releases/tag/windows">点我出发-Github</a></p>
+href="https://limeblogs.github.io/Masturbation-Helper/">点我直达</a></p>
 <script type="text&#x2F;javascript" src="https://unpkg.com/kity@2.0.4/dist/kity.min.js"></script><script type="text&#x2F;javascript" src="https://unpkg.com/kityminder-core@1.4.50/dist/kityminder.core.min.js"></script><script defer="true" type="text&#x2F;javascript" src="https://unpkg.com/hexo-simple-mindmap@0.8.0/dist/mindmap.min.js"></script><link rel="stylesheet" type="text&#x2F;css" href="https://unpkg.com/hexo-simple-mindmap@0.8.0/dist/mindmap.min.css">]]></content>
       <categories>
-        <category>教程</category>
+        <category>Github</category>
       </categories>
       <tags>
-        <tag>教程</tag>
-        <tag>指南</tag>
+        <tag>Github</tag>
         <tag>资源</tag>
-        <tag>Phira</tag>
-        <tag>Phigros</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>莱姆の更新日志</title>
-    <url>/2025/01/15/updatelog/</url>
-    <content><![CDATA[<h2 id="前言">前言</h2>
-<p>莱姆｜Lime
-是我于25-1-13日晚上所搭建的一个博客项目<br>其目的是为了平时在上面写一些有的没的，我觉得这是一件很值得记录的事情<br>故在Hexo的基本配置完成后，我决定开始编写该博客的更新日志<br></p>
-<h3 id="版本更新规律">版本更新规律</h3>
-<p>该博客决定以大的版本号来决定，某些细小的更新将算作一个大版本<code>就是写在首页的版本号</code><br>例如：βONE<br>这是一开始的版本，在我添加了n多新功能后，ONE将会变成TWO，THREE<br>等到了一定的限度后将会使用罗马数字代替<br>总而言之就是一堆小功能更新后更新一个大的版本号。</p>
-<h2 id="更新日志">更新日志</h2>
-<p>前言已结束，将开始进入大的更新日志！</p>
-<h3 id="βone">βONE</h3>
-<p><img src="/LimePan/Update-beta1.webp"
-alt="Beta1-βONE 版本封面" /><br></p>
-<p><strong>2025-01-15</strong></p>
-<p><br>一切的开始！一切的起源，起因只是我的灵光一闪？</p>
-<hr />
-<h4 id="更新内容">更新内容</h4>
-<ul>
-<li>安装<code>hexo-simple-mindmap</code>插件，对hexo提供了简易的思维导图支持
-<blockquote class="pullquote mindmap mindmap-md"><ul>
-<li>βONE更新内容
-<ul>
-<li>将网站基本内容几乎全部配置完毕
-<ul>
-<li>首页样式</li>
-<li>网站封面</li>
-<li>主题选择配置</li>
-<li>图床选择</li>
-</ul></li>
-<li>插件添加
-<ul>
-<li>hexo-simple-mindmap</li>
-<li>hexo-theme-solitude</li>
-<li>添加置顶功能</li>
-</ul></li>
-<li>将本地Hexo推送至Githubpages</li>
-<li>更新了一篇文章[不算作本篇]</li>
-</ul></li>
-</ul>
-</blockquote></li>
-<li>网站颜色配置基本完成</li>
-<li>添加置顶功能</li>
-<li>部分功能启用调整</li>
-<li>主题基本选择完毕</li>
-<li>*其实就是思维导图里的东西</li>
-</ul>
-<h3 id="βtwo">βTWO</h3>
-<p><img src="/LimePan/Update-beta2.webp"
-alt="Beta2-βTWO 版本封面" /><br></p>
-<hr />
-<p><strong>2025-05-17</strong></p>
-<p>网站更新许多功能，补齐许多用户以及使用方面包括视觉方面的许多问题。</p>
-<hr />
-<h4 id="更新内容-1">更新内容</h4>
-<blockquote>
-<p>具体的功能实现方法大多可以在<a
-href="https://limeblogs.github.io/2025/01/15/LAB/">Lime实验室</a>查看实现方法和使用方法。</p>
-</blockquote>
-<p><br></p>
-<p><strong>思维导图略写</strong></p>
-<p><br></p>
-<blockquote class="pullquote mindmap mindmap-md"><ul>
-<li>βTWO更新内容
-<ul>
-<li>功能方面
-<ul>
-<li>数学公式支持</li>
-<li>Tikz支持</li>
-<li>文章支持隐藏</li>
-</ul></li>
-<li>用户使用方面
-<ul>
-<li>更新评论系统</li>
-<li>更新页脚</li>
-<li>更新友情链接</li>
-<li>修正部分文章bug</li>
-<li>启用懒加载</li>
-<li>其它优化</li>
-</ul></li>
-<li>视觉方面
-<ul>
-<li>修改字体</li>
-<li>美化首页排版</li>
-</ul></li>
-<li>文章推送方面
-<ul>
-<li>使用插件实现自动URL推送</li>
-</ul></li>
-<li>插件与功能调整
-<ul>
-<li>太多了记不清</li>
-</ul></li>
-<li>文章更新
-<ul>
-<li>更新七篇文章</li>
-</ul></li>
-</ul></li>
-</ul>
-</blockquote>
-<p><br></p>
-<hr />
-<p><strong>具体更新细节</strong></p>
-<ul>
-<li><p><strong>使用Giscus</strong>驱动评论系统，现在可以使用Github登陆</p></li>
-<li><p><strong>友情链接更新</strong>现在可以向LimeOnTop@outlook.com发送邮件以推送你的网站URL</p></li>
-<li><p><strong>图片懒加载</strong>支持，现在许多用户可以更加快速的访问该站点（存疑）</p></li>
-<li><p><strong>PC端文章三列显示</strong>很奇怪，部分设备有效，部分设备无效</p></li>
-<li><p><strong>使用Harmony
-Sans</strong>字体，现在你看的就是该字体。</p></li>
-<li><p><strong>SEO更新将会更加频繁</strong>你将更容易在Bing搜到本站（仅限bing）</p></li>
-<li><p><strong>修复部分页面的排版Bug</strong>要是其它部分还有问题……呵呵🙂</p></li>
-<li><p><strong>编不下去了</strong>感觉这些天就做了这些，其它的都是我这个站长所用的功能</p></li>
-</ul>
-<h4 id="关于该版本">关于该版本</h4>
-<blockquote>
-<p>该版本(beta2)可能是此站点停留时间最长的版本，因为很多功能已经完善，这可能也意味着LimeBlogs进入平稳区，以后将会持续更新文章。</p>
-</blockquote>
-<h3 id="βthree">βTHREE</h3>
-<p><img src="/LimePan/Update-beta3.webp"
-alt="Beta3-βTHREE 版本封面" /><br></p>
-<hr />
-<p><strong>2026-04-04</strong><br> 网站再优化，逐步完善。</p>
-<hr />
-<h4 id="更新内容-2">更新内容</h4>
-<blockquote class="pullquote mindmap mindmap-md"><ul>
-<li>β3更新内容
-<ul>
-<li>外观更新
-<ul>
-<li>四季动态壁纸</li>
-<li>页脚更新</li>
-<li>二十四节气日历</li>
-</ul></li>
-<li>功能更新
-<ul>
-<li>RSS/Atom订阅支持</li>
-<li>富媒体支持</li>
-<li>隐私政策更新</li>
-</ul></li>
-<li>Bug修复
-<ul>
-<li>修复由PJAX导致的时钟显示错误</li>
-<li>修复顶部导航栏标题图标消失错误</li>
-<li>修复由MeetingAPI链接失效导致的音乐胶囊失效错误</li>
-<li>去除“错误的”文章过期功能</li>
-</ul></li>
-<li>其他更新
-<ul>
-<li>压缩网站绝大多数图片</li>
-<li>性能优化</li>
-<li>全部源代码开源</li>
-<li>搜索引擎提交流程优化</li>
-</ul></li>
-</ul></li>
-</ul>
-</blockquote>
-<hr />
-<p><strong>2026-02-07</strong></p>
-<ul>
-<li><p>将网站上绝大多数的图片进行压缩，访问速度加快。</p></li>
-<li><p>修改部分配置，微调调整首页样式</p></li>
-<li><p>修复时钟的由PJAX导致的显示错位</p></li>
-<li><p>增加节气显示与动态背景（可根据节气自动更换背景）</p></li>
-</ul>
-<p><img src="/LimePan/updatelog/spring_home.webp"
-alt="Limeの空间 - 春" /><br></p>
-<p><img src="/LimePan/updatelog/summer_home.webp"
-alt="Limeの空间 - 夏" /><br></p>
-<p><img src="/LimePan/updatelog/autumn_home.webp"
-alt="Limeの空间 - 秋" /><br></p>
-<p><img src="/LimePan/updatelog/winter_home.webp"
-alt="Limeの空间 - 冬" /><br></p>
-<blockquote>
-<p>什么？你问我为什么都是<code>立春</code>？那当然是我懒得改了。</p>
-</blockquote>
-<p><strong>2026-04-04</strong></p>
-<ul>
-<li>RSS更新</li>
-<li>修复MeetingAPI导致的bug</li>
-</ul>
-<h4 id="关于该版本-1">关于该版本</h4>
-<blockquote>
-<p>没啥更新的了，BetaIII应当是目前最佳的版本。</p>
-</blockquote>
-<script type="text&#x2F;javascript" src="https://unpkg.com/kity@2.0.4/dist/kity.min.js"></script><script type="text&#x2F;javascript" src="https://unpkg.com/kityminder-core@1.4.50/dist/kityminder.core.min.js"></script><script defer="true" type="text&#x2F;javascript" src="https://unpkg.com/hexo-simple-mindmap@0.8.0/dist/mindmap.min.js"></script><link rel="stylesheet" type="text&#x2F;css" href="https://unpkg.com/hexo-simple-mindmap@0.8.0/dist/mindmap.min.css">]]></content>
-      <categories>
-        <category>主站建设</category>
-      </categories>
-      <tags>
-        <tag>博客</tag>
-        <tag>Hexo</tag>
-        <tag>置顶</tag>
-        <tag>更新日志</tag>
+        <tag>Fork</tag>
+        <tag>项目</tag>
       </tags>
   </entry>
   <entry>
@@ -1944,6 +1573,377 @@ href="https://github.com/Oscar1640">Oscar1640</a>！没有你的成品内核我�
         <tag>安卓</tag>
         <tag>Root</tag>
         <tag>刷机</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>莱姆の更新日志</title>
+    <url>/2025/01/15/updatelog/</url>
+    <content><![CDATA[<h2 id="前言">前言</h2>
+<p>莱姆｜Lime
+是我于25-1-13日晚上所搭建的一个博客项目<br>其目的是为了平时在上面写一些有的没的，我觉得这是一件很值得记录的事情<br>故在Hexo的基本配置完成后，我决定开始编写该博客的更新日志<br></p>
+<h3 id="版本更新规律">版本更新规律</h3>
+<p>该博客决定以大的版本号来决定，某些细小的更新将算作一个大版本<code>就是写在首页的版本号</code><br>例如：βONE<br>这是一开始的版本，在我添加了n多新功能后，ONE将会变成TWO，THREE<br>等到了一定的限度后将会使用罗马数字代替<br>总而言之就是一堆小功能更新后更新一个大的版本号。</p>
+<h2 id="更新日志">更新日志</h2>
+<p>前言已结束，将开始进入大的更新日志！</p>
+<h3 id="βone">βONE</h3>
+<p><img src="/LimePan/Update-beta1.webp"
+alt="Beta1-βONE 版本封面" /><br></p>
+<p><strong>2025-01-15</strong></p>
+<p><br>一切的开始！一切的起源，起因只是我的灵光一闪？</p>
+<hr />
+<h4 id="更新内容">更新内容</h4>
+<ul>
+<li>安装<code>hexo-simple-mindmap</code>插件，对hexo提供了简易的思维导图支持
+<blockquote class="pullquote mindmap mindmap-md"><ul>
+<li>βONE更新内容
+<ul>
+<li>将网站基本内容几乎全部配置完毕
+<ul>
+<li>首页样式</li>
+<li>网站封面</li>
+<li>主题选择配置</li>
+<li>图床选择</li>
+</ul></li>
+<li>插件添加
+<ul>
+<li>hexo-simple-mindmap</li>
+<li>hexo-theme-solitude</li>
+<li>添加置顶功能</li>
+</ul></li>
+<li>将本地Hexo推送至Githubpages</li>
+<li>更新了一篇文章[不算作本篇]</li>
+</ul></li>
+</ul>
+</blockquote></li>
+<li>网站颜色配置基本完成</li>
+<li>添加置顶功能</li>
+<li>部分功能启用调整</li>
+<li>主题基本选择完毕</li>
+<li>*其实就是思维导图里的东西</li>
+</ul>
+<h3 id="βtwo">βTWO</h3>
+<p><img src="/LimePan/Update-beta2.webp"
+alt="Beta2-βTWO 版本封面" /><br></p>
+<hr />
+<p><strong>2025-05-17</strong></p>
+<p>网站更新许多功能，补齐许多用户以及使用方面包括视觉方面的许多问题。</p>
+<hr />
+<h4 id="更新内容-1">更新内容</h4>
+<blockquote>
+<p>具体的功能实现方法大多可以在<a
+href="https://limeblogs.github.io/2025/01/15/LAB/">Lime实验室</a>查看实现方法和使用方法。</p>
+</blockquote>
+<p><br></p>
+<p><strong>思维导图略写</strong></p>
+<p><br></p>
+<blockquote class="pullquote mindmap mindmap-md"><ul>
+<li>βTWO更新内容
+<ul>
+<li>功能方面
+<ul>
+<li>数学公式支持</li>
+<li>Tikz支持</li>
+<li>文章支持隐藏</li>
+</ul></li>
+<li>用户使用方面
+<ul>
+<li>更新评论系统</li>
+<li>更新页脚</li>
+<li>更新友情链接</li>
+<li>修正部分文章bug</li>
+<li>启用懒加载</li>
+<li>其它优化</li>
+</ul></li>
+<li>视觉方面
+<ul>
+<li>修改字体</li>
+<li>美化首页排版</li>
+</ul></li>
+<li>文章推送方面
+<ul>
+<li>使用插件实现自动URL推送</li>
+</ul></li>
+<li>插件与功能调整
+<ul>
+<li>太多了记不清</li>
+</ul></li>
+<li>文章更新
+<ul>
+<li>更新七篇文章</li>
+</ul></li>
+</ul></li>
+</ul>
+</blockquote>
+<p><br></p>
+<hr />
+<p><strong>具体更新细节</strong></p>
+<ul>
+<li><p><strong>使用Giscus</strong>驱动评论系统，现在可以使用Github登陆</p></li>
+<li><p><strong>友情链接更新</strong>现在可以向LimeOnTop@outlook.com发送邮件以推送你的网站URL</p></li>
+<li><p><strong>图片懒加载</strong>支持，现在许多用户可以更加快速的访问该站点（存疑）</p></li>
+<li><p><strong>PC端文章三列显示</strong>很奇怪，部分设备有效，部分设备无效</p></li>
+<li><p><strong>使用Harmony
+Sans</strong>字体，现在你看的就是该字体。</p></li>
+<li><p><strong>SEO更新将会更加频繁</strong>你将更容易在Bing搜到本站（仅限bing）</p></li>
+<li><p><strong>修复部分页面的排版Bug</strong>要是其它部分还有问题……呵呵🙂</p></li>
+<li><p><strong>编不下去了</strong>感觉这些天就做了这些，其它的都是我这个站长所用的功能</p></li>
+</ul>
+<h4 id="关于该版本">关于该版本</h4>
+<blockquote>
+<p>该版本(beta2)可能是此站点停留时间最长的版本，因为很多功能已经完善，这可能也意味着LimeBlogs进入平稳区，以后将会持续更新文章。</p>
+</blockquote>
+<h3 id="βthree">βTHREE</h3>
+<p><img src="/LimePan/Update-beta3.webp"
+alt="Beta3-βTHREE 版本封面" /><br></p>
+<hr />
+<p><strong>2026-04-04</strong><br> 网站再优化，逐步完善。</p>
+<hr />
+<h4 id="更新内容-2">更新内容</h4>
+<blockquote class="pullquote mindmap mindmap-md"><ul>
+<li>β3更新内容
+<ul>
+<li>外观更新
+<ul>
+<li>四季动态壁纸</li>
+<li>页脚更新</li>
+<li>二十四节气日历</li>
+</ul></li>
+<li>功能更新
+<ul>
+<li>RSS/Atom订阅支持</li>
+<li>富媒体支持</li>
+<li>隐私政策更新</li>
+</ul></li>
+<li>Bug修复
+<ul>
+<li>修复由PJAX导致的时钟显示错误</li>
+<li>修复顶部导航栏标题图标消失错误</li>
+<li>修复由MeetingAPI链接失效导致的音乐胶囊失效错误</li>
+<li>去除“错误的”文章过期功能</li>
+</ul></li>
+<li>其他更新
+<ul>
+<li>压缩网站绝大多数图片</li>
+<li>性能优化</li>
+<li>全部源代码开源</li>
+<li>搜索引擎提交流程优化</li>
+</ul></li>
+</ul></li>
+</ul>
+</blockquote>
+<hr />
+<p><strong>2026-02-07</strong></p>
+<ul>
+<li><p>将网站上绝大多数的图片进行压缩，访问速度加快。</p></li>
+<li><p>修改部分配置，微调调整首页样式</p></li>
+<li><p>修复时钟的由PJAX导致的显示错位</p></li>
+<li><p>增加节气显示与动态背景（可根据节气自动更换背景）</p></li>
+</ul>
+<p><img src="/LimePan/updatelog/spring_home.webp"
+alt="Limeの空间 - 春" /><br></p>
+<p><img src="/LimePan/updatelog/summer_home.webp"
+alt="Limeの空间 - 夏" /><br></p>
+<p><img src="/LimePan/updatelog/autumn_home.webp"
+alt="Limeの空间 - 秋" /><br></p>
+<p><img src="/LimePan/updatelog/winter_home.webp"
+alt="Limeの空间 - 冬" /><br></p>
+<blockquote>
+<p>什么？你问我为什么都是<code>立春</code>？那当然是我懒得改了。</p>
+</blockquote>
+<p><strong>2026-04-04</strong></p>
+<ul>
+<li>RSS更新</li>
+<li>修复MeetingAPI导致的bug</li>
+</ul>
+<h4 id="关于该版本-1">关于该版本</h4>
+<blockquote>
+<p>没啥更新的了，BetaIII应当是目前最佳的版本。</p>
+</blockquote>
+<script type="text&#x2F;javascript" src="https://unpkg.com/kity@2.0.4/dist/kity.min.js"></script><script type="text&#x2F;javascript" src="https://unpkg.com/kityminder-core@1.4.50/dist/kityminder.core.min.js"></script><script defer="true" type="text&#x2F;javascript" src="https://unpkg.com/hexo-simple-mindmap@0.8.0/dist/mindmap.min.js"></script><link rel="stylesheet" type="text&#x2F;css" href="https://unpkg.com/hexo-simple-mindmap@0.8.0/dist/mindmap.min.css">]]></content>
+      <categories>
+        <category>主站建设</category>
+      </categories>
+      <tags>
+        <tag>博客</tag>
+        <tag>Hexo</tag>
+        <tag>置顶</tag>
+        <tag>更新日志</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>【入坑指南】Phira完整入坑指南！</title>
+    <url>/2025/05/20/phira/</url>
+    <content><![CDATA[<h2 id="准备工作">准备工作</h2>
+<p>一个可以使用QQ邮箱的QQ或者任意其它邮箱，用于注册和登陆Phira。</p>
+<h3 id="phira-介绍">Phira-介绍</h3>
+<blockquote>
+<p>Phira是在Phigros源码的基础上开发的一款非商业社区性音游，是Phigros最大的第三方社区<br>你可以<a
+href="https://github.com/TeamFlos/phira">点我</a>跳转到它的官方Github.</p>
+</blockquote>
+<blockquote>
+<p>该应用支持Windows, Android, iOS, MacOS,
+甚至Linux！？该篇目篇幅有限，只写了安卓端的下载教程，软件内的使用方法通用。</p>
+</blockquote>
+<blockquote>
+<p>iOS最简单的下载方法就是使用外区AppleID登陆Appstore后下载，没有可以考虑自行下载ipa包签名安装。</p>
+</blockquote>
+<h2 id="下载phira">下载Phira</h2>
+<p>每个平台都可以下载并游玩Phira，最简单的方法的通过Github
+Releases下载，本站也提供镜像的下载页面。</p>
+<h3 id="通过github">通过Github</h3>
+<div class="admonition fail">
+<p class="admonition-title">
+提示
+</p>
+<p>
+使用Github下载需要您拥有一个良好的网络环境，说人话，就是大陆用户不方便下载（大多数）
+</p>
+</div>
+<p><a
+href="https://github.com/TeamFlos/phira/releases/">点我</a>跳转至下载页面，跳转后选择与自己设备相符的版本下载即可（iOS需要签名后安装）</p>
+<p><img src="/LimePan/Phira/phira_download.webp"
+alt="Github发行版界面预览" /><br></p>
+<h3 id="通过第三方镜像下载">通过第三方镜像下载</h3>
+<blockquote>
+<p>Github在中国的速度实在是一坨，谢天谢地，总有救世主愿意无私为大家搭建镜像，这可以很快提升下载速度。</p>
+</blockquote>
+<h4 id="dmocken的phira下载站">Dmocken的Phira下载站</h4>
+<p><a
+href="http://60.205.141.124:5244/Phira游戏本体/">点我</a>跳转至镜像下载页面，跳转后选择与自己设备相符的版本下载即可（iOS需要签名后安装）</p>
+<p><img src="/LimePan/Phira/phira_download_mirror.webp"
+alt="Dmocken镜像页预览" /><br></p>
+<h2 id="注册并登陆phira">注册并登陆Phira</h2>
+<p>Phira在不登陆的情况下无法使用谱面社区（无法在线下载谱面）和上传成绩，因此，你需要注册一个Phira账号以正常使用Phira。</p>
+<p><img src="/LimePan/Phira/mainmenu-not-login.webp"
+alt="首次进入Phira预览" /><br></p>
+<blockquote>
+<p>点击右上角的头像按钮</p>
+</blockquote>
+<p><img src="/LimePan/Phira/Signin.webp" alt="登陆界面预览" /><br></p>
+<blockquote>
+<p>点击下方注册按钮，填写你的邮箱和你要注册的账号密码，密码满足8位有英文数字就行。</p>
+</blockquote>
+<blockquote>
+<p>之后打开你的邮箱，查看邮件，如果收件箱没有可以在垃圾邮件里查看Phira的注册验证邮件</p>
+</blockquote>
+<p>如果一切顺利，那么你应该就可以使用你所填写的密码和账号登陆了。</p>
+<h2 id="phira的使用">Phira的使用</h2>
+<h3 id="调整延迟">调整延迟</h3>
+<blockquote>
+<p>你可以点击主界面右下角的“设置”，然后切换至音频选项卡以调整延迟。</p>
+</blockquote>
+<p><img src="/LimePan/Phira/change_delay.webp" alt="调整延迟" /><br></p>
+<h3 id="下载谱面">下载谱面</h3>
+<blockquote>
+<p>你需要知道的是“未上架”的谱面数量远高于“上架”的谱面数量，且“未上架”的谱面无法增长rks</p>
+</blockquote>
+<p><img src="/LimePan/Phira/putaway.webp" alt="上架" /><br></p>
+<p><img src="/LimePan/Phira/not_putaway.webp" alt="未上架" /><br></p>
+<p>挑一首你喜欢的铺子，进入后下载直接开打即可</p>
+<h3 id="导入">导入</h3>
+<p>Phira支持导入自定义谱面和自定义音符资源包，向下查看具体操作。</p>
+<div class="admonition note">
+<p class="admonition-title">
+提示
+</p>
+<p>
+你需要自己提前下载好谱面/资源包文件！
+</p>
+</div>
+<h4 id="导入资源包">导入资源包</h4>
+<blockquote>
+<p>在主界面点击“资源包”选项卡，然后点击“＋”号，选择资源包文件即可</p>
+</blockquote>
+<p><img src="/LimePan/Phira/respack.webp" alt="资源包" /><br></p>
+<p><img src="/LimePan/Phira/pack_file_import.webp"
+alt="导入资源包" /><br></p>
+<h4 id="导入谱面">导入谱面</h4>
+<blockquote>
+<p>在“谱面库”选项卡，单击右上角的“导入”按钮，后选择你的zip谱面文件即可，与资源包导入同理。</p>
+</blockquote>
+<p><img src="/LimePan/Phira/local.webp" alt="本地谱面" /><br></p>
+<p><img src="/LimePan/Phira/puzi_file_import.webp"
+alt="导入本地谱面" /><br></p>
+<h3 id="phira练习功能">Phira“练习”功能</h3>
+<blockquote>
+<p>Phira具有非常强大的练习功能，支持对铺子变速和自定义开头与结尾。</p>
+</blockquote>
+<hr />
+<p><strong>在铺子的详情页</strong>单击右上角三个点</p>
+<p><img src="/LimePan/Phira/puzi.webp" alt="详情" /><br></p>
+<p>然后点击练习，你就可以进入练习模式。</p>
+<p><img src="/LimePan/Phira/practice.webp" alt="练习页面" /><br></p>
+<h2 id="寻找第三方资源">寻找第三方资源</h2>
+<div class="admonition note">
+<p class="admonition-title">
+提示
+</p>
+<p>
+该页面还在建设中，期待后续更新。
+</p>
+</div>
+<h3 id="phizone">Phizone</h3>
+<blockquote>
+<p>PhiZone是一个提供Phigros谱面二创资源的平台，需要注册并同意服务条款才能使用。<br>来自-<a
+href="https://wiki.xhsr.org.cn/PhiZone">吾萌百科</a></p>
+</blockquote>
+<hr />
+<p>你可以在这里下载许多谱面，貌似登陆后才可以使用并下载？ <br> <a
+href="https://www.phi.zone/">点我出发</a></p>
+<h3 id="prprblog">prprBlog</h3>
+<blockquote>
+<p>该网站收录了许多的免费音符资源包，无需登陆即可免费下载</p>
+</blockquote>
+<p><a href="https://prprblog.kevin2106.top/">点我出发</a></p>
+<h3 id="phira官方文档">Phira官方文档</h3>
+<blockquote>
+<p>此站点为Phira的官方文档，包含许多小白开发者可能会遇到的问题</p>
+</blockquote>
+<p><a
+href="https://teamflos.github.io/phira-docs/index.html">点我出发</a></p>
+<h3 id="phitogether">Phitogether</h3>
+<blockquote>
+<p>该站点为Phigros的在线版网页社区，可以在线游玩自制谱，甚至可以自己导入本地谱面进行游玩。</p>
+</blockquote>
+<p><a href="https://phitogether.fun/">点我出发</a></p>
+<h3 id="rephiedit">Re:PhiEdit</h3>
+<div class="admonition fail">
+<p class="admonition-title">
+提示
+</p>
+<p>
+该工具只存在Windows版本！
+</p>
+</div>
+<blockquote>
+<p>Re’:’PhiEdit，简称RPE，是由cmdysj开发的Phigros谱面制作软件。</p>
+</blockquote>
+<p>这是一款非常强大的自制谱制作器，你可以通过Wiki页面的下载链接下载 <br>
+<a href="https://pgrfm.miraheze.org/wiki/Re:PhiEdit">点我出发</a></p>
+<h3 id="open-phiedit">Open-PhiEdit</h3>
+<div class="admonition fail">
+<p class="admonition-title">
+提示
+</p>
+<p>
+该工具只存在Windows版本！该软件使用Electron框架编写，也许你可以自己考虑编译构建其它平台的版本？
+</p>
+</div>
+<blockquote>
+<p>一款十分简洁的开源谱面制作工具</p>
+</blockquote>
+<p><a
+href="https://github.com/cbs001/open-phiedit/releases/tag/windows">点我出发-Github</a></p>
+<script type="text&#x2F;javascript" src="https://unpkg.com/kity@2.0.4/dist/kity.min.js"></script><script type="text&#x2F;javascript" src="https://unpkg.com/kityminder-core@1.4.50/dist/kityminder.core.min.js"></script><script defer="true" type="text&#x2F;javascript" src="https://unpkg.com/hexo-simple-mindmap@0.8.0/dist/mindmap.min.js"></script><link rel="stylesheet" type="text&#x2F;css" href="https://unpkg.com/hexo-simple-mindmap@0.8.0/dist/mindmap.min.css">]]></content>
+      <categories>
+        <category>教程</category>
+      </categories>
+      <tags>
+        <tag>教程</tag>
+        <tag>指南</tag>
+        <tag>资源</tag>
+        <tag>Phira</tag>
+        <tag>Phigros</tag>
       </tags>
   </entry>
 </search>
